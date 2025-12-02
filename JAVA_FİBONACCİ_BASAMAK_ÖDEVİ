@@ -1,0 +1,36 @@
+import java.util.Scanner;
+public class Verilenodevler {
+
+    public static void main(String[] args) {
+        //0 99 arasında basamakları toplamı fibonaçi sayısı olan tam sayıları listeleyen program
+        //ilk önce fibonaççi nasıl yapılır onu yazalım
+        Scanner input=new Scanner(System.in);
+        int i=0;
+        int j=1;
+        int toplam_fibonaci = 0; 
+        System.out.println("İki basamaklı bir sayı giriniz: ");
+         int num1=input.nextInt();
+        int toplam_basamak=0;
+        int temp=num1;
+        for(int k=0;k<100;k++){
+            toplam_fibonaci=i+j;
+            j=i;
+            i=toplam_fibonaci;
+            
+             while(num1>0){
+                int bas=num1%10;
+                num1=num1/10;
+                toplam_basamak+=bas;
+        }         
+      }
+        if(toplam_fibonaci==toplam_basamak){
+                 System.out.println(temp+" "+"sayısı ile fibonaççi sayısı olan tam sayılardan biri eşittir");
+             }
+                if(toplam_fibonaci!=toplam_basamak){
+                      System.out.println(temp+" "+"sayısı ile fibonaççi sayısı olan tam sayılardan biri eşit değildir");
+                }
+               
+             
+        
+    }
+}
